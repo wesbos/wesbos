@@ -8,13 +8,16 @@ export default function FooterVideo() {
       </h3>
       <iframe
         style={{ width: '100%', aspectRatio: '16 / 9', border: 0 }}
-        src="https://www.youtube.com/embed/JGQCcCzuS88"
-        title="I Turned My Office into an Interactive 3D Model with AI"
+        src="https://www.youtube.com/embed/vd8k71CLs4o"
+        title="I Built a Mini Mega Tree with 1,240 LEDs"
+        loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowFullScreen
       />
-      <p>I Turned My Office into an Interactive 3D Model with AI</p>
-      <a href="/3d-model-anything">Read More →</a>
+      <p>
+        <a href="https://www.youtube.com/watch?v=vd8k71CLs4o">I Built a Mini Mega Tree with 1,240 LEDs</a>
+      </p>
+      <a href="/mini-mega-tree">Read More →</a>
     </div>
   );
 }

@@ -1,0 +1,41 @@
+---
+title: "I Built a Mini Mega Tree with 1,240 LEDs"
+slug: mini-mega-tree
+category:
+  - JavaScript
+  - Workflow + Tooling
+date: 2026-12-17T09:00:00
+image: mini-mega-tree.jpg
+---
+
+Last year I put permanent Christmas lights in the soffits and made LED frames for the windows. This year I had 1,300 LEDs and a question. How big of a Christmas tree could I make with them?
+
+About four feet tall. 😂
+
+It's called a **Mini Mega Tree** and yes, I'm well on my way to becoming _that house_.
+
+<iframe style={{ width: '100%', aspectRatio: '16 / 9', border: 0 }} src="https://www.youtube.com/embed/vd8k71CLs4o" title="I Built a Mini Mega Tree with 1,240 LEDs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+
+**[Watch on YouTube](https://www.youtube.com/watch?v=vd8k71CLs4o) · [Try Mega Tree Builder](https://megatree.wesbos.com/) · [Grab the code on GitHub](https://github.com/wesbos/mega-tree-builder)**
+
+Thanks to OpenAI for sponsoring this video.
+
+## How tall is a string of 50 lights?
+
+If you put a light in every hole on a strip with one-inch spacing, you've got 49 inches between the first and last light. Now lean that strip in towards the middle of the tree. How tall is it? What if you skip every other hole? What if you only do the front half because nobody's looking at the back of the thing?
+
+So naturally I built a website to figure out how long to cut a piece of pipe.
+
+I used Codex and Three.js to build [Mega Tree Builder](https://megatree.wesbos.com/). Punch in how many pixels you have and it'll give you a bunch of different trees you can build. You can spin them around, try out the animations and download the 3D printable parts and a cut list for the conduit.
+
+I went with 24 strands of 50 WS2811 bullet pixels, spaced an inch apart, all the way around. That's 1,200 lights. The other 40 are in the star.
+
+I used 1-inch EMT for the frame and little ball bungees to keep the strips tight. Turns out 24 bungees put a whole lot of tension on the base. I snapped one of the arms off the 3D printed hub putting the lights on and had to beef it up.
+
+## It's a 24 × 50 pixel screen
+
+My favourite bit is the drawing tool. If you unwrap the tree, you've got a little 24 × 50 pixel canvas. I can draw on my phone and watch it show up on the tree in the driveway.
+
+One small problem. Guess where my Wi-Fi gets really bad?
+
+For the animations I ended up exporting **animated GIFs** and saving them right on the ESP32 running [WLED](https://kno.wled.ge/). Now I can pick an animation, close the browser and go back inside while the tree keeps playing it.
