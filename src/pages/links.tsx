@@ -10,7 +10,7 @@ const links = [
   { label: '3D Model Anything — GitHub', href: 'https://github.com/wesbos/3d-model-anything' },
   { label: 'Thrift Store Video', href: 'https://www.youtube.com/watch?v=orcmbqaDoik' },
   { label: 'Syntax', href: 'https://syntax.fm' },
-  { label: 'Download Codex + ChatGPT', href: 'https://www.chatgpt.com/download/' },
+  { label: 'Try Codex', href: 'https://openai.com/codex/' },
   { label: 'Thrift Store Finder Github Repo', href: 'https://github.com/wesbos/yard-sale' },
 ];
 
@@ -20,7 +20,7 @@ export default function LinksPage(props: PageProps<'/links'>) {
       <MetaTags
         {...props}
         title="Links"
-        description="Quick links to Wes Bos's home page, the Syntax podcast, and ChatGPT."
+        description="Quick links to Wes Bos's home page, the Syntax podcast, and OpenAI Codex."
       />
       <main className={styles.linksPage}>
         <header>
